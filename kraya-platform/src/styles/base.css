@@ -1,0 +1,80 @@
+/* ═══════════════════════════════════════════
+   src/styles/base.css
+   Reset CSS + éléments de base
+═══════════════════════════════════════════ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.rtl { direction: rtl; }
+
+/* ── Scrollbar personnalisée ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+/* ── Liens ── */
+a { color: inherit; text-decoration: none; }
+
+/* ── Images ── */
+img { max-width: 100%; display: block; }
+
+/* ── Formulaires ── */
+input, select, textarea, button {
+  font-family: var(--font);
+  font-size: 15px;
+}
+
+/* ── Contenu principal ── */
+.main-content {
+  flex: 1;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 32px;
+}
+
+/* ── Titres ── */
+h1, h2, h3, h4 {
+  font-family: var(--font-titre);
+  line-height: 1.2;
+  color: var(--text);
+}
+
+/* ── Animations globales ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main-content { padding: 24px 16px; }
+}

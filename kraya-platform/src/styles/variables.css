@@ -1,0 +1,58 @@
+/* ═══════════════════════════════════════════
+   src/styles/variables.css
+   Variables CSS globales du projet KRAYA
+═══════════════════════════════════════════ */
+
+:root {
+  /* ── Couleurs principales ── */
+  --primary:        #0EA5E9;
+  --primary-dark:   #0284C7;
+  --primary-faded:  rgba(14, 165, 233, 0.10);
+  --danger:         #EF4444;
+  --danger-faded:   rgba(239, 68, 68, 0.10);
+  --success:        #22C55E;
+  --success-faded:  rgba(34, 197, 94, 0.10);
+  --warning:        #F59E0B;
+
+  /* ── Fond & surfaces ── */
+  --bg:             #F0F9FF;
+  --bg-card:        #FFFFFF;
+  --bg-alt:         #E0F2FE;
+
+  /* ── Texte ── */
+  --text:           #0F172A;
+  --text-muted:     #64748B;
+  --text-light:     #94A3B8;
+
+  /* ── Bordures ── */
+  --border:         #E2E8F0;
+  --border-focus:   var(--primary);
+
+  /* ── Typographie ── */
+  --font:           'DM Sans', system-ui, sans-serif;
+  --font-titre:     'Syne', system-ui, sans-serif;
+
+  /* ── Espacements ── */
+  --radius-sm:      8px;
+  --radius:         12px;
+  --radius-lg:      20px;
+
+  /* ── Ombres ── */
+  --shadow-sm:      0 1px 8px rgba(14, 165, 233, 0.06);
+  --shadow:         0 4px 24px rgba(14, 165, 233, 0.10);
+  --shadow-lg:      0 16px 48px rgba(14, 165, 233, 0.16);
+
+  /* ── Transitions ── */
+  --transition:     all 0.20s ease;
+}
+
+/* ── Mode sombre ── */
+body.dark {
+  --primary-faded:  rgba(14, 165, 233, 0.15);
+  --bg:             #0F172A;
+  --bg-card:        #1E293B;
+  --bg-alt:         #0F172A;
+  --text:           #F1F5F9;
+  --text-muted:     #94A3B8;
+  --border:         #334155;
+}
